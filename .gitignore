@@ -6,5 +6,5 @@ dist/
 .env.production.local
 *.log
 
-.env*
 !.env.example
+config.bat
